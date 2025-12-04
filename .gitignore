@@ -1,0 +1,54 @@
+# -------------------------
+# Python cache folders
+# -------------------------
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# -------------------------
+# Virtual environment
+# -------------------------
+venv/
+.env/
+.env*/
+
+# -------------------------
+# OS-generated files
+# -------------------------
+.DS_Store
+Thumbs.db
+
+# -------------------------
+# VSCode settings
+# -------------------------
+.vscode/
+
+# -------------------------
+# Data files (processed outputs)
+# -------------------------
+data/preprocessed_articles.csv
+data/preprocessed_articles_with_terms.json
+data/preprocessed_articles_with_terms.ndjson
+
+# Raw dataset may be big – OPTIONAL:
+# Uncomment if you don't want raw articles in GitHub
+# data/raw_articles.json
+
+# -------------------------
+# Outputs
+# -------------------------
+outputs/
+!outputs/.gitkeep
+
+# -------------------------
+# Logs
+# -------------------------
+*.log
+
+# -------------------------
+# Model artefacts or large files
+# -------------------------
+*.bin
+*.pt
+*.model

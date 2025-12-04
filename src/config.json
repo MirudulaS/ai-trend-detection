@@ -1,0 +1,15 @@
+{
+  "sources": [
+    "https://techcrunch.com",
+    "https://thenextweb.com",
+    "https://wired.com",
+    "https://venturebeat.com"
+  ],
+  "known_technologies": [
+    "artificial intelligence", "ai", "internet of things", "iot", "blockchain",
+    "robotics", "quantum computing", "quantum", "machine learning", "ml",
+    "deep learning", "dl"
+  ],
+  "scrape_max_articles_per_site": 40,
+  "min_article_length": 200
+}
